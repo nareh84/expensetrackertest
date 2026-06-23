@@ -1,0 +1,289 @@
+{% extends "base.html" %}
+
+{% block title %}Privacy Policy — Spendly{% endblock %}
+
+{% block head %}
+<style>
+    .terms-section {
+        max-width: 760px;
+        margin: 0 auto;
+        padding: 4rem 2rem 6rem;
+    }
+
+    .terms-badge {
+        display: inline-block;
+        background: var(--accent-light);
+        color: var(--accent);
+        font-size: 0.75rem;
+        font-weight: 600;
+        letter-spacing: 0.08em;
+        text-transform: uppercase;
+        padding: 0.35rem 0.85rem;
+        border-radius: 999px;
+        margin-bottom: 1.25rem;
+    }
+
+    .terms-title {
+        font-family: var(--font-display);
+        font-size: clamp(2rem, 4vw, 3rem);
+        line-height: 1.15;
+        letter-spacing: -0.02em;
+        color: var(--ink);
+        margin-bottom: 0.75rem;
+    }
+
+    .terms-meta {
+        font-size: 0.85rem;
+        color: var(--ink-faint);
+        margin-bottom: 3rem;
+        padding-bottom: 2rem;
+        border-bottom: 1px solid var(--border);
+    }
+
+    .terms-toc {
+        background: var(--paper-warm);
+        border: 1px solid var(--border);
+        border-radius: var(--radius-md);
+        padding: 1.5rem 2rem;
+        margin-bottom: 3rem;
+    }
+
+    .terms-toc-title {
+        font-size: 0.75rem;
+        font-weight: 600;
+        letter-spacing: 0.08em;
+        text-transform: uppercase;
+        color: var(--ink-muted);
+        margin-bottom: 0.75rem;
+    }
+
+    .terms-toc ol {
+        padding-left: 1.25rem;
+        display: flex;
+        flex-direction: column;
+        gap: 0.35rem;
+    }
+
+    .terms-toc a {
+        font-size: 0.9rem;
+        color: var(--accent);
+        font-weight: 500;
+    }
+
+    .terms-toc a:hover { text-decoration: underline; }
+
+    .terms-body { display: flex; flex-direction: column; gap: 2.75rem; }
+
+    .terms-clause { scroll-margin-top: 80px; }
+
+    .terms-clause-heading {
+        font-family: var(--font-display);
+        font-size: 1.35rem;
+        color: var(--ink);
+        margin-bottom: 1rem;
+        display: flex;
+        align-items: baseline;
+        gap: 0.6rem;
+    }
+
+    .terms-clause-num {
+        font-size: 0.75rem;
+        font-weight: 600;
+        letter-spacing: 0.06em;
+        text-transform: uppercase;
+        color: var(--ink-faint);
+        white-space: nowrap;
+    }
+
+    .terms-clause p {
+        font-size: 0.95rem;
+        color: var(--ink-soft);
+        line-height: 1.8;
+        margin-bottom: 0.85rem;
+    }
+
+    .terms-clause p:last-child { margin-bottom: 0; }
+
+    .terms-clause ul {
+        padding-left: 1.25rem;
+        display: flex;
+        flex-direction: column;
+        gap: 0.5rem;
+        margin-top: 0.5rem;
+    }
+
+    .terms-clause li {
+        font-size: 0.95rem;
+        color: var(--ink-soft);
+        line-height: 1.7;
+    }
+
+    .terms-divider {
+        border: none;
+        border-top: 1px solid var(--border-soft);
+    }
+
+    .terms-contact {
+        background: var(--accent-light);
+        border: 1px solid #c5d9c9;
+        border-radius: var(--radius-md);
+        padding: 1.5rem 2rem;
+        margin-top: 3rem;
+    }
+
+    .terms-contact p {
+        font-size: 0.9rem;
+        color: var(--ink-soft);
+        line-height: 1.7;
+    }
+
+    .terms-contact strong { color: var(--ink); }
+</style>
+{% endblock %}
+
+{% block content %}
+
+<section class="terms-section">
+
+    <div class="terms-badge">Legal</div>
+    <h1 class="terms-title">Privacy Policy</h1>
+    <p class="terms-meta">Last updated: June 2026 &nbsp;·&nbsp; Effective immediately upon account creation</p>
+
+    <nav class="terms-toc">
+        <p class="terms-toc-title">Contents</p>
+        <ol>
+            <li><a href="#collect">Data We Collect</a></li>
+            <li><a href="#use">How We Use Your Data</a></li>
+            <li><a href="#storage">Data Storage</a></li>
+            <li><a href="#third-party">Third Party Services</a></li>
+            <li><a href="#contact">Contact Us</a></li>
+        </ol>
+    </nav>
+
+    <div class="terms-body">
+
+        <div class="terms-clause" id="collect">
+            <h2 class="terms-clause-heading">
+                <span class="terms-clause-num">01 &mdash;</span>
+                Data We Collect
+            </h2>
+            <p>
+                Spendly collects only the information necessary to provide the expense tracking service.
+                We do not collect data beyond what you explicitly provide to us.
+            </p>
+            <p>When you create an account, we collect:</p>
+            <ul>
+                <li>Your full name and email address, used to identify your account.</li>
+                <li>A password, stored exclusively as a one-way cryptographic hash — never in plain text.</li>
+            </ul>
+            <p>When you log expenses, we collect:</p>
+            <ul>
+                <li>The amount, category, date, and optional description you enter for each transaction.</li>
+            </ul>
+            <p>
+                We do not collect payment card information, bank account details, government identification,
+                or any financial credentials. Spendly is a manual tracking tool — it does not connect
+                to your bank or any financial institution.
+            </p>
+        </div>
+
+        <hr class="terms-divider">
+
+        <div class="terms-clause" id="use">
+            <h2 class="terms-clause-heading">
+                <span class="terms-clause-num">02 &mdash;</span>
+                How We Use Your Data
+            </h2>
+            <p>
+                Your data is used solely to operate and improve the Spendly service. Specifically, we use it to:
+            </p>
+            <ul>
+                <li>Authenticate you when you sign in and maintain your session securely.</li>
+                <li>Display your expense history, category breakdowns, and spending summaries.</li>
+                <li>Allow you to filter, edit, and delete your own records.</li>
+                <li>Diagnose technical issues and improve reliability of the service.</li>
+            </ul>
+            <p>
+                We do not use your data for advertising, profiling, or any purpose unrelated to the
+                core functionality of the app. We do not sell your data to any third party under
+                any circumstances.
+            </p>
+        </div>
+
+        <hr class="terms-divider">
+
+        <div class="terms-clause" id="storage">
+            <h2 class="terms-clause-heading">
+                <span class="terms-clause-num">03 &mdash;</span>
+                Data Storage
+            </h2>
+            <p>
+                Your data is stored in a local SQLite database on the server running Spendly. We take
+                reasonable precautions to protect it, including encrypted connections and hashed passwords.
+            </p>
+            <p>
+                You have the right to access, correct, and delete your personal data at any time.
+                To request full account deletion, contact us and your data will be permanently removed
+                within 30 days.
+            </p>
+            <p>
+                We retain your data for as long as your account remains active. If you have not logged
+                in for an extended period, we may notify you before any data is removed.
+            </p>
+        </div>
+
+        <hr class="terms-divider">
+
+        <div class="terms-clause" id="third-party">
+            <h2 class="terms-clause-heading">
+                <span class="terms-clause-num">04 &mdash;</span>
+                Third Party Services
+            </h2>
+            <p>
+                Spendly uses a small number of third-party services strictly for delivering the user
+                interface. No personal data or expense records are shared with these services.
+            </p>
+            <ul>
+                <li>
+                    <strong>Google Fonts</strong> — used to load the DM Serif Display and DM Sans typefaces.
+                    When your browser requests these fonts, Google's servers may log your IP address
+                    in accordance with Google's own privacy policy.
+                </li>
+            </ul>
+            <p>
+                We do not use analytics platforms, advertising networks, social media trackers,
+                or any other third-party scripts that observe your behaviour within the app.
+            </p>
+        </div>
+
+        <hr class="terms-divider">
+
+        <div class="terms-clause" id="contact">
+            <h2 class="terms-clause-heading">
+                <span class="terms-clause-num">05 &mdash;</span>
+                Contact Us
+            </h2>
+            <p>
+                If you have questions about this Privacy Policy, want to request a copy of your data,
+                or wish to have your account deleted, please reach out to us directly. We are committed
+                to handling all privacy requests promptly and transparently.
+            </p>
+            <p>
+                We will respond to all privacy-related enquiries within 5 business days.
+            </p>
+        </div>
+
+    </div>
+
+    <div class="terms-contact">
+        <p>
+            <strong>Your privacy matters.</strong><br>
+            Spendly is built on the principle that your financial data belongs to you alone.
+            If anything in this policy is unclear, we're happy to explain it. Don't hesitate
+            to get in touch.
+        </p>
+    </div>
+
+</section>
+
+{% endblock %}

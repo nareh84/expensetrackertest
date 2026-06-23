@@ -1,0 +1,298 @@
+{% extends "base.html" %}
+
+{% block title %}Terms and Conditions — Spendly{% endblock %}
+
+{% block head %}
+<style>
+    .terms-section {
+        max-width: 760px;
+        margin: 0 auto;
+        padding: 4rem 2rem 6rem;
+    }
+
+    .terms-badge {
+        display: inline-block;
+        background: var(--accent-light);
+        color: var(--accent);
+        font-size: 0.75rem;
+        font-weight: 600;
+        letter-spacing: 0.08em;
+        text-transform: uppercase;
+        padding: 0.35rem 0.85rem;
+        border-radius: 999px;
+        margin-bottom: 1.25rem;
+    }
+
+    .terms-title {
+        font-family: var(--font-display);
+        font-size: clamp(2rem, 4vw, 3rem);
+        line-height: 1.15;
+        letter-spacing: -0.02em;
+        color: var(--ink);
+        margin-bottom: 0.75rem;
+    }
+
+    .terms-meta {
+        font-size: 0.85rem;
+        color: var(--ink-faint);
+        margin-bottom: 3rem;
+        padding-bottom: 2rem;
+        border-bottom: 1px solid var(--border);
+    }
+
+    .terms-toc {
+        background: var(--paper-warm);
+        border: 1px solid var(--border);
+        border-radius: var(--radius-md);
+        padding: 1.5rem 2rem;
+        margin-bottom: 3rem;
+    }
+
+    .terms-toc-title {
+        font-size: 0.75rem;
+        font-weight: 600;
+        letter-spacing: 0.08em;
+        text-transform: uppercase;
+        color: var(--ink-muted);
+        margin-bottom: 0.75rem;
+    }
+
+    .terms-toc ol {
+        padding-left: 1.25rem;
+        display: flex;
+        flex-direction: column;
+        gap: 0.35rem;
+    }
+
+    .terms-toc a {
+        font-size: 0.9rem;
+        color: var(--accent);
+        font-weight: 500;
+    }
+
+    .terms-toc a:hover { text-decoration: underline; }
+
+    .terms-body { display: flex; flex-direction: column; gap: 2.75rem; }
+
+    .terms-clause { scroll-margin-top: 80px; }
+
+    .terms-clause-heading {
+        font-family: var(--font-display);
+        font-size: 1.35rem;
+        color: var(--ink);
+        margin-bottom: 1rem;
+        display: flex;
+        align-items: baseline;
+        gap: 0.6rem;
+    }
+
+    .terms-clause-num {
+        font-size: 0.75rem;
+        font-weight: 600;
+        letter-spacing: 0.06em;
+        text-transform: uppercase;
+        color: var(--ink-faint);
+        white-space: nowrap;
+    }
+
+    .terms-clause p {
+        font-size: 0.95rem;
+        color: var(--ink-soft);
+        line-height: 1.8;
+        margin-bottom: 0.85rem;
+    }
+
+    .terms-clause p:last-child { margin-bottom: 0; }
+
+    .terms-clause ul {
+        padding-left: 1.25rem;
+        display: flex;
+        flex-direction: column;
+        gap: 0.5rem;
+        margin-top: 0.5rem;
+    }
+
+    .terms-clause li {
+        font-size: 0.95rem;
+        color: var(--ink-soft);
+        line-height: 1.7;
+    }
+
+    .terms-divider {
+        border: none;
+        border-top: 1px solid var(--border-soft);
+    }
+
+    .terms-contact {
+        background: var(--accent-light);
+        border: 1px solid #c5d9c9;
+        border-radius: var(--radius-md);
+        padding: 1.5rem 2rem;
+        margin-top: 3rem;
+    }
+
+    .terms-contact p {
+        font-size: 0.9rem;
+        color: var(--ink-soft);
+        line-height: 1.7;
+    }
+
+    .terms-contact strong { color: var(--ink); }
+</style>
+{% endblock %}
+
+{% block content %}
+
+<section class="terms-section">
+
+    <div class="terms-badge">Legal</div>
+    <h1 class="terms-title">Terms and Conditions</h1>
+    <p class="terms-meta">Last updated: June 2026 &nbsp;·&nbsp; Effective immediately upon account creation</p>
+
+    <nav class="terms-toc">
+        <p class="terms-toc-title">Contents</p>
+        <ol>
+            <li><a href="#acceptance">Acceptance of Terms</a></li>
+            <li><a href="#service">Use of Service</a></li>
+            <li><a href="#data">User Data</a></li>
+            <li><a href="#liability">Limitation of Liability</a></li>
+            <li><a href="#changes">Changes to Terms</a></li>
+        </ol>
+    </nav>
+
+    <div class="terms-body">
+
+        <div class="terms-clause" id="acceptance">
+            <h2 class="terms-clause-heading">
+                <span class="terms-clause-num">01 &mdash;</span>
+                Acceptance of Terms
+            </h2>
+            <p>
+                By creating an account or using Spendly in any capacity, you confirm that you have read,
+                understood, and agree to be bound by these Terms and Conditions. If you do not agree
+                with any part of these terms, you must not use the service.
+            </p>
+            <p>
+                These terms constitute a legally binding agreement between you and Spendly. You must
+                be at least 13 years of age to use this service. If you are under 18, you confirm that
+                you have obtained parental or guardian consent.
+            </p>
+        </div>
+
+        <hr class="terms-divider">
+
+        <div class="terms-clause" id="service">
+            <h2 class="terms-clause-heading">
+                <span class="terms-clause-num">02 &mdash;</span>
+                Use of Service
+            </h2>
+            <p>
+                Spendly provides a personal expense tracking tool that allows you to log, categorise,
+                and review your financial transactions. The service is intended for personal, non-commercial
+                use only.
+            </p>
+            <p>You agree not to:</p>
+            <ul>
+                <li>Use the service for any unlawful purpose or in violation of any applicable regulations.</li>
+                <li>Attempt to gain unauthorised access to any part of the system or another user's account.</li>
+                <li>Reverse-engineer, copy, or reproduce any part of the application without written permission.</li>
+                <li>Upload or transmit malicious code, scripts, or harmful content of any kind.</li>
+                <li>Use automated tools or bots to access or interact with the service.</li>
+            </ul>
+            <p>
+                We reserve the right to suspend or terminate accounts that violate these terms without
+                prior notice.
+            </p>
+        </div>
+
+        <hr class="terms-divider">
+
+        <div class="terms-clause" id="data">
+            <h2 class="terms-clause-heading">
+                <span class="terms-clause-num">03 &mdash;</span>
+                User Data
+            </h2>
+            <p>
+                You retain full ownership of the expense data you enter into Spendly. By using the
+                service, you grant us a limited, non-exclusive licence to store and process your data
+                solely for the purpose of operating the application.
+            </p>
+            <p>
+                We do not sell, rent, or share your personal financial data with third parties.
+                Your password is stored as a one-way cryptographic hash and is never stored or
+                transmitted in plain text.
+            </p>
+            <p>
+                You are responsible for keeping your login credentials secure. If you believe your
+                account has been compromised, you should change your password immediately. We are not
+                liable for any loss resulting from unauthorised access caused by your failure to
+                maintain credential security.
+            </p>
+            <p>
+                You may request deletion of your account and associated data at any time by contacting
+                us. Upon deletion, your data will be permanently removed within 30 days.
+            </p>
+        </div>
+
+        <hr class="terms-divider">
+
+        <div class="terms-clause" id="liability">
+            <h2 class="terms-clause-heading">
+                <span class="terms-clause-num">04 &mdash;</span>
+                Limitation of Liability
+            </h2>
+            <p>
+                Spendly is provided on an "as is" and "as available" basis without warranties of any kind,
+                either express or implied. We do not guarantee that the service will be uninterrupted,
+                error-free, or completely secure.
+            </p>
+            <p>
+                Spendly is a personal tracking tool only. It does not constitute financial advice,
+                tax guidance, or any form of regulated financial service. You should consult a qualified
+                financial professional for any decisions relating to your finances.
+            </p>
+            <p>
+                To the fullest extent permitted by applicable law, Spendly and its developers shall not
+                be liable for any indirect, incidental, special, or consequential damages arising from
+                your use of, or inability to use, the service — including but not limited to loss of data,
+                loss of income, or business interruption.
+            </p>
+        </div>
+
+        <hr class="terms-divider">
+
+        <div class="terms-clause" id="changes">
+            <h2 class="terms-clause-heading">
+                <span class="terms-clause-num">05 &mdash;</span>
+                Changes to Terms
+            </h2>
+            <p>
+                We may update these Terms and Conditions from time to time to reflect changes in the
+                service, applicable law, or our practices. When we make material changes, we will
+                update the "Last updated" date at the top of this page.
+            </p>
+            <p>
+                Continued use of Spendly after any changes are posted constitutes your acceptance
+                of the revised terms. If you do not agree with the updated terms, you must stop
+                using the service.
+            </p>
+            <p>
+                We encourage you to review this page periodically. It is your responsibility to stay
+                informed of any changes.
+            </p>
+        </div>
+
+    </div>
+
+    <div class="terms-contact">
+        <p>
+            <strong>Questions about these terms?</strong><br>
+            If you have any questions or concerns about these Terms and Conditions, please reach out
+            to us. We're committed to being transparent about how Spendly works and how your data
+            is handled.
+        </p>
+    </div>
+
+</section>
+
+{% endblock %}
